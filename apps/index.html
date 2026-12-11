@@ -14,6 +14,106 @@
   <meta property="og:url" content="https://liquidsuncreative.com/apps/">
   <meta property="og:site_name" content="Liquid Sun Creative">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://liquidsuncreative.com/apps/#flatcam",
+      "name": "ƒlatcam",
+      "description": "ƒlatcam is the camera I wanted after 20 years of shooting: no clutter between you and the picture. It ships with looks I made from my own work, and lets you make yours.",
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "iOS",
+      "url": "https://liquidsuncreative.com/apps/#flatcam",
+      "downloadUrl": "https://apps.apple.com/us/app/%C6%92latcam/id6835015210",
+      "sameAs": [
+        "https://apps.apple.com/us/app/%C6%92latcam/id6835015210"
+      ],
+      "publisher": {
+        "@id": "https://liquidsuncreative.com/#org"
+      },
+      "author": {
+        "@id": "https://liquidsuncreative.com/#founder"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://liquidsuncreative.com/apps/#clear-the-grid",
+      "name": "Clear the Grid",
+      "description": "Clear every red and blue block to finish the level, then take on the next grid.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "iOS",
+      "url": "https://liquidsuncreative.com/apps/#clear-the-grid",
+      "downloadUrl": "https://apps.apple.com/us/app/clear-the-grid-puzzle/id6840787630",
+      "sameAs": [
+        "https://apps.apple.com/us/app/clear-the-grid-puzzle/id6840787630"
+      ],
+      "publisher": {
+        "@id": "https://liquidsuncreative.com/#org"
+      },
+      "author": {
+        "@id": "https://liquidsuncreative.com/#founder"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://liquidsuncreative.com/apps/#doyourwork",
+      "name": "DOYOURWORK",
+      "description": "Chores earn points, points earn bragging rights. Finish your work and the games unlock.",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "iOS",
+      "url": "https://liquidsuncreative.com/apps/#doyourwork",
+      "downloadUrl": "https://apps.apple.com/us/app/doyourwork/id6833601994",
+      "sameAs": [
+        "https://apps.apple.com/us/app/doyourwork/id6833601994"
+      ],
+      "publisher": {
+        "@id": "https://liquidsuncreative.com/#org"
+      },
+      "author": {
+        "@id": "https://liquidsuncreative.com/#founder"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://liquidsuncreative.com/apps/#eat-the-prey",
+      "name": "Eat the Prey",
+      "description": "Its own game, and the one DOYOURWORK hands you once the work is done.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "iOS",
+      "url": "https://liquidsuncreative.com/apps/#eat-the-prey",
+      "downloadUrl": "https://apps.apple.com/us/app/eat-the-prey-snake-game/id6840778737",
+      "sameAs": [
+        "https://apps.apple.com/us/app/eat-the-prey-snake-game/id6840778737"
+      ],
+      "publisher": {
+        "@id": "https://liquidsuncreative.com/#org"
+      },
+      "author": {
+        "@id": "https://liquidsuncreative.com/#founder"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://liquidsuncreative.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Apps",
+          "item": "https://liquidsuncreative.com/apps/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alata&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -28,6 +128,27 @@
     .app-icon { width: 4rem; height: 4rem; border-radius: 22%; display: grid; place-items: center; color: #fff; font-size: 1.8rem; line-height: 1; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
     .status { display: inline-block; font-family: 'IBM Plex Mono', monospace; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; padding: .15rem .45rem; border-radius: 3px; margin-bottom: .5rem; border: 1px solid var(--rule); color: var(--muted); }
     .status.live { background: var(--gamma); border-color: var(--gamma); color: var(--ink); }
+
+    /* ---- iPhone Duo ---- */
+    .duo { justify-self: center; display: flex; gap: 3px; width: min(100%, 22rem); aspect-ratio: 2 / 1.55; padding: .55rem; border-radius: 1.6rem; background: #0d0b0a; box-shadow: 0 30px 60px rgba(0,0,0,.35); }
+    .duo .pane { flex: 1; border-radius: 1.1rem; position: relative; overflow: hidden; background: url('/blog/s4u22/DSC03700.jpg') center / cover; }
+    .duo .pane.dials { background: #15120f; display: flex; flex-direction: column; justify-content: center; gap: .55rem; padding: 0 1rem; }
+    .duo .dial { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: .6rem; letter-spacing: .1em; color: #c9bfa8; border-bottom: 1px solid #3a332c; padding-bottom: .35rem; }
+    .duo .dial b { color: #F6F0E0; font-weight: 500; }
+    .duo .badge { position: absolute; top: 8%; left: 8%; font-family: 'IBM Plex Mono', monospace; font-size: .58rem; letter-spacing: .1em; color: #fff; background: #2F4BFF; padding: .2rem .45rem; border-radius: 3px; }
+    .duo-modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; margin: 0 0 1.5rem; }
+    .duo-mode { border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); overflow: hidden; }
+    .duo-mode .shot { aspect-ratio: 4 / 3; display: grid; place-items: center; text-align: center; padding: 1rem; background: repeating-linear-gradient(135deg, var(--surface), var(--surface) 10px, var(--bg) 10px, var(--bg) 20px); color: var(--muted); font-family: 'IBM Plex Mono', monospace; font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; border-bottom: 1px solid var(--rule); }
+    .duo-mode div.txt { padding: 1rem 1.1rem 1.2rem; }
+    .duo-mode h3 { font-size: 1.05rem; font-weight: 400; margin: 0 0 .3rem; }
+    .duo-mode p { color: var(--muted); margin: 0; font-size: .92rem; }
+    /* ---- FAQ ---- */
+    .faq { display: grid; gap: .75rem; max-width: 52rem; }
+    .faq details { border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); padding: 1rem 1.25rem; }
+    .faq summary { cursor: pointer; font-size: 1.05rem; }
+    .faq details p { color: var(--muted); margin: .7rem 0 0; }
+    .duo-wrap { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); gap: 2rem; align-items: center; margin-bottom: 1.5rem; }
+    @media (max-width: 760px) { .duo-wrap { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -53,7 +174,7 @@
       <p class="crumbs mono"><a href="/">Home</a> / Apps</p>
       <p class="mono eyebrow">Apps</p>
       <h1>Same eye, <em>smaller screen.</em></h1>
-      <p class="lede">After 20 years behind a camera and a drone, I build the apps I want on my own phone. Four are out now on the App Store: ƒlatcam, Clear the Grid, DOYOURWORK and Eat the Prey. The rest are on the bench.</p>
+      <p class="lede">After 20 years behind a camera and a drone, I build the apps I want on my own phone, from Brighton, Colorado. Four are out now on the App Store: ƒlatcam, Clear the Grid, DOYOURWORK and Eat the Prey. The rest are on the bench.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#flatcam">Meet ƒlatcam</a>
         <a class="btn btn-ghost" href="/blog/">Get the newsletter</a>
@@ -105,6 +226,25 @@
             <a class="btn btn-primary" href="https://apps.apple.com/us/app/eat-the-prey-snake-game/id6840778737">Get it on the App Store</a>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="flatcam-duo" aria-labelledby="h-duo">
+    <div class="container">
+      <div class="duo-wrap">
+        <div class="section-head" style="margin:0">
+          <p class="mono eyebrow">ƒlatcam on iPhone Duo</p>
+          <h2 id="h-duo">A camera that folds like one.</h2>
+          <p>Closed and held sideways, the outer screen is the viewfinder. Open it flat for a strip of dials. Fold it halfway on a table and the bottom half becomes a camera top plate.</p>
+          <div class="cta-row"><a class="btn btn-primary" href="https://apps.apple.com/us/app/%C6%92latcam/id6835015210">Get ƒlatcam on the App Store</a></div>
+        </div>
+        <div class="duo" role="img" aria-label="ƒlatcam open on an iPhone Duo, with the viewfinder on one screen and the dial strip on the other"><div class="pane"><span class="badge">ƒLATCAM</span></div><div class="pane dials"><span class="dial">LOOK <b>DUO</b></span><span class="dial">EXPOSURE <b>+0.3</b></span><span class="dial">LENS <b>1×</b></span><span class="dial">FRAME <b>24</b></span><span class="dial">FLAT <b>ON</b></span></div></div>
+      </div>
+      <div class="duo-modes">
+        <article class="duo-mode"><div class="txt"><h3>Closed, held sideways</h3><p>The whole outer screen becomes the viewfinder.</p></div></article>
+        <article class="duo-mode"><div class="txt"><h3>Open flat</h3><p>A strip of real dials: look, exposure, lens, frame counter and the FLAT switch.</p></div></article>
+        <article class="duo-mode"><div class="txt"><h3>Half open on a table</h3><p>The bottom half turns into a camera top plate.</p></div></article>
       </div>
     </div>
   </section>

@@ -20,40 +20,154 @@
   <meta name="twitter:description" content="Drone mapping, video and iPhone apps from a Colorado photographer. Brighton, Colorado.">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "@id": "https://liquidsuncreative.com/#service",
-    "name": "Liquid Sun Creative",
-    "url": "https://liquidsuncreative.com/",
-    "description": "Drone services, aerial mapping, and cinematic video marketing for construction, real estate, telecom, and outdoor brands.",
-    "email": "mailto:matt@gissentanna.com",
-    "telephone": "+1-720-965-5359",
-    "founder": {
-      "@type": "Person",
-      "name": "Matthew Gissentanna",
-      "url": "https://gissentanna.com/matthew/",
-      "sameAs": ["https://www.linkedin.com/in/matthewgissentanna/", "https://github.com/mattgiss"],
-      "jobTitle": "Geospatial Analyst & UAS Pilot",
-      "hasCredential": "FAA Part 107 Remote Pilot"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
+      "@id": "https://liquidsuncreative.com/#org",
+      "name": "Liquid Sun Creative",
+      "url": "https://liquidsuncreative.com/",
+      "logo": "https://liquidsuncreative.com/logo.png",
+      "image": "https://liquidsuncreative.com/blog/s4u3/LSC06760.jpg",
+      "description": "A Colorado studio run by Matthew Gissentanna Sr.: FAA Part 107 drone mapping, inspection and cinematic video for construction, real estate, telecom and outdoor brands, plus iPhone apps including ƒlatcam.",
+      "foundingDate": "2019",
+      "email": "mailto:matt@gissentanna.com",
+      "telephone": "+1-720-965-5359",
+      "founder": {
+        "@id": "https://liquidsuncreative.com/#founder"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brighton",
+        "addressRegion": "CO",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://gissentanna.com/matthew/",
+        "https://github.com/mattgiss"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://liquidsuncreative.com/apps/#flatcam"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://liquidsuncreative.com/apps/#clear-the-grid"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://liquidsuncreative.com/apps/#doyourwork"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://liquidsuncreative.com/apps/#eat-the-prey"
+          }
+        }
+      ]
     },
-    "areaServed": [
-      { "@type": "City", "name": "Brighton", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Thornton", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Northglenn", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Commerce City", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Aurora", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Denver", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Lakewood", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Wheat Ridge", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Westminster", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Arvada", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Broomfield", "containedInPlace": { "@type": "State", "name": "Colorado" } },
-      { "@type": "City", "name": "Henderson", "containedInPlace": { "@type": "State", "name": "Colorado" } }
-    ],
-    "address": { "@type": "PostalAddress", "addressLocality": "Brighton", "addressRegion": "CO", "addressCountry": "US" },
-    "knowsAbout": ["Drone services", "Aerial photogrammetry", "Orthomosaic mapping", "Construction progress monitoring", "Asset inspection", "Telecom tower inspection", "Video marketing", "Real estate video", "Cinematography", "FAA Part 107"]
-  }
+    {
+      "@type": "Person",
+      "@id": "https://liquidsuncreative.com/#founder",
+      "name": "Matthew Gissentanna Sr.",
+      "url": "https://gissentanna.com/matthew/",
+      "sameAs": [
+        "https://www.linkedin.com/in/matthewgissentanna/",
+        "https://github.com/mattgiss"
+      ],
+      "jobTitle": "Geospatial Analyst, UAS Pilot and Photographer",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "FAA Part 107 Remote Pilot Certificate"
+      },
+      "worksFor": {
+        "@id": "https://liquidsuncreative.com/#org"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://liquidsuncreative.com/#website",
+      "url": "https://liquidsuncreative.com/",
+      "name": "Liquid Sun Creative",
+      "publisher": {
+        "@id": "https://liquidsuncreative.com/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://liquidsuncreative.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who runs Liquid Sun Creative?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Liquid Sun Creative is run by Matthew Gissentanna Sr., an FAA Part 107 drone pilot, geospatial analyst and photographer with 20 years behind the camera. The studio is based in Brighton, Colorado, and was founded in 2019."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What drone services does Liquid Sun Creative offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Construction progress monitoring, 2D orthomosaic mapping that is ready for GIS, asset, rooftop and telecom inspection, and cinematic video for real estate, outdoor brands and industrial clients."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Liquid Sun Creative licensed and insured to fly drones commercially?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every flight is run by an FAA Part 107 certified remote pilot, and the studio is insured for commercial drone operations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does Liquid Sun Creative fly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Across the Denver metro and the north and central Front Range, including Brighton, Thornton, Northglenn, Commerce City, Aurora, Denver, Lakewood, Wheat Ridge, Westminster, Arvada, Broomfield and Henderson, and nationwide for the right project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What apps does Liquid Sun Creative make?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four iPhone apps are on the App Store: ƒlatcam, a raw camera with film-style looks; Clear the Grid, a grid puzzle game; DOYOURWORK, a chores and points app for families; and Eat the Prey, an arcade snake game. More are in development."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is ƒlatcam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ƒlatcam is an iPhone camera app that shoots a clean, flat picture without heavy phone processing, then applies looks made by Matthew Gissentanna live in the viewfinder. You can also build your own looks. On iPhone Duo it uses the folding screens as a viewfinder, a dial strip and a camera top plate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I hire Liquid Sun Creative?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email matt@gissentanna.com or call (720) 965-5359 with what you need, when you need it and where. Replies usually come within one business day."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -427,6 +541,25 @@
     .status.live { background: var(--gamma); border-color: var(--gamma); color: var(--ink); }
     .app-card .store { display: inline-block; margin-top: .55rem; font-family: 'IBM Plex Mono', monospace; font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
 
+    /* ---- iPhone Duo ---- */
+    .duo { justify-self: center; display: flex; gap: 3px; width: min(100%, 22rem); aspect-ratio: 2 / 1.55; padding: .55rem; border-radius: 1.6rem; background: #0d0b0a; box-shadow: 0 30px 60px rgba(0,0,0,.35); }
+    .duo .pane { flex: 1; border-radius: 1.1rem; position: relative; overflow: hidden; background: url('/blog/s4u22/DSC03700.jpg') center / cover; }
+    .duo .pane.dials { background: #15120f; display: flex; flex-direction: column; justify-content: center; gap: .55rem; padding: 0 1rem; }
+    .duo .dial { display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: .6rem; letter-spacing: .1em; color: #c9bfa8; border-bottom: 1px solid #3a332c; padding-bottom: .35rem; }
+    .duo .dial b { color: #F6F0E0; font-weight: 500; }
+    .duo .badge { position: absolute; top: 8%; left: 8%; font-family: 'IBM Plex Mono', monospace; font-size: .58rem; letter-spacing: .1em; color: #fff; background: #2F4BFF; padding: .2rem .45rem; border-radius: 3px; }
+    .duo-modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; margin: 0 0 1.5rem; }
+    .duo-mode { border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); overflow: hidden; }
+    .duo-mode .shot { aspect-ratio: 4 / 3; display: grid; place-items: center; text-align: center; padding: 1rem; background: repeating-linear-gradient(135deg, var(--surface), var(--surface) 10px, var(--bg) 10px, var(--bg) 20px); color: var(--muted); font-family: 'IBM Plex Mono', monospace; font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; border-bottom: 1px solid var(--rule); }
+    .duo-mode div.txt { padding: 1rem 1.1rem 1.2rem; }
+    .duo-mode h3 { font-size: 1.05rem; font-weight: 400; margin: 0 0 .3rem; }
+    .duo-mode p { color: var(--muted); margin: 0; font-size: .92rem; }
+    /* ---- FAQ ---- */
+    .faq { display: grid; gap: .75rem; max-width: 52rem; }
+    .faq details { border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); padding: 1rem 1.25rem; }
+    .faq summary { cursor: pointer; font-size: 1.05rem; }
+    .faq details p { color: var(--muted); margin: .7rem 0 0; }
+
     @media (max-width: 640px) {
       .container { padding: 0 1.25rem; }
       section.band { padding: 3.5rem 0; }
@@ -565,12 +698,17 @@
       <div class="feature">
         <div>
           <span class="status live">On the App Store</span>
-          <p class="mono" style="margin:.6rem 0 0">Camera · iPhone</p>
+          <p class="mono" style="margin:.6rem 0 0">Camera · iPhone and iPhone Duo</p>
           <h3>ƒlatcam</h3>
           <p>ƒlatcam is the camera I wanted after 20 years of shooting: no clutter between you and the picture. It ships with looks I made from my own work, and lets you make yours.</p>
           <div class="cta-row"><a class="btn btn-primary" href="https://apps.apple.com/us/app/%C6%92latcam/id6835015210">Get it on the App Store</a><a class="btn btn-ghost" href="/apps/#flatcam" style="color:var(--linen)">About ƒlatcam</a></div>
         </div>
-        <div class="phone" role="img" aria-label="ƒlatcam on an iPhone, showing one of Matthew's photos"><div class="screen"><span class="badge">ƒLATCAM</span><span class="shutter"></span></div></div>
+        <div class="duo" role="img" aria-label="ƒlatcam open on an iPhone Duo, with the viewfinder on one screen and the dial strip on the other"><div class="pane"><span class="badge">ƒLATCAM</span></div><div class="pane dials"><span class="dial">LOOK <b>DUO</b></span><span class="dial">EXPOSURE <b>+0.3</b></span><span class="dial">LENS <b>1×</b></span><span class="dial">FRAME <b>24</b></span><span class="dial">FLAT <b>ON</b></span></div></div>
+      </div>
+      <div class="duo-modes">
+        <article class="duo-mode"><div class="txt"><h3>Closed, held sideways</h3><p>The whole outer screen becomes the viewfinder.</p></div></article>
+        <article class="duo-mode"><div class="txt"><h3>Open flat</h3><p>A strip of real dials: look, exposure, lens, frame counter and the FLAT switch.</p></div></article>
+        <article class="duo-mode"><div class="txt"><h3>Half open on a table</h3><p>The bottom half turns into a camera top plate.</p></div></article>
       </div>
       <div class="app-grid">
         <article class="app-card">
@@ -704,6 +842,24 @@
             <li>Portfolio: <a href="https://gissentanna.com/matthew/">gissentanna.com/matthew</a></li>
           </ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-head">
+        <p class="mono eyebrow">Questions</p>
+        <h2 id="faq-heading">Straight answers.</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Who runs Liquid Sun Creative?</summary><p>Liquid Sun Creative is run by Matthew Gissentanna Sr., an FAA Part 107 drone pilot, geospatial analyst and photographer with 20 years behind the camera. The studio is based in Brighton, Colorado, and was founded in 2019.</p></details>
+        <details><summary>What drone services does Liquid Sun Creative offer?</summary><p>Construction progress monitoring, 2D orthomosaic mapping that is ready for GIS, asset, rooftop and telecom inspection, and cinematic video for real estate, outdoor brands and industrial clients.</p></details>
+        <details><summary>Is Liquid Sun Creative licensed and insured to fly drones commercially?</summary><p>Yes. Every flight is run by an FAA Part 107 certified remote pilot, and the studio is insured for commercial drone operations.</p></details>
+        <details><summary>Where does Liquid Sun Creative fly?</summary><p>Across the Denver metro and the north and central Front Range, including Brighton, Thornton, Northglenn, Commerce City, Aurora, Denver, Lakewood, Wheat Ridge, Westminster, Arvada, Broomfield and Henderson, and nationwide for the right project.</p></details>
+        <details><summary>What apps does Liquid Sun Creative make?</summary><p>Four iPhone apps are on the App Store: ƒlatcam, a raw camera with film-style looks; Clear the Grid, a grid puzzle game; DOYOURWORK, a chores and points app for families; and Eat the Prey, an arcade snake game. More are in development.</p></details>
+        <details><summary>What is ƒlatcam?</summary><p>ƒlatcam is an iPhone camera app that shoots a clean, flat picture without heavy phone processing, then applies looks made by Matthew Gissentanna live in the viewfinder. You can also build your own looks. On iPhone Duo it uses the folding screens as a viewfinder, a dial strip and a camera top plate.</p></details>
+        <details><summary>How do I hire Liquid Sun Creative?</summary><p>Email matt@gissentanna.com or call (720) 965-5359 with what you need, when you need it and where. Replies usually come within one business day.</p></details>
       </div>
     </div>
   </section>
