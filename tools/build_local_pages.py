@@ -169,6 +169,7 @@ def header(active=""):
       <nav class="site-nav" aria-label="Primary">
         <a href="/services/"{cls('services')}>Services</a>
         <a href="/areas-served/"{cls('areas')}>Areas Served</a>
+        <a href="/apps/">Apps</a>
         <a href="/#work">Work</a>
         <a href="/blog/">Newsletter</a>
         <a href="/#contact">Contact</a>

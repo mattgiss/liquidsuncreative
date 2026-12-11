@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Liquid Sun Creative | Drone Services, Aerial Mapping &amp; Video Marketing — Denver, CO</title>
-  <meta name="description" content="Liquid Sun Creative — FAA Part 107 drone services, aerial mapping, and cinematic video marketing for construction, real estate, telecom, and outdoor brands. Denver, Colorado.">
+  <title>Liquid Sun Creative | Drone Services, Aerial Mapping, Video &amp; Apps | Denver, CO</title>
+  <meta name="description" content="Liquid Sun Creative: FAA Part 107 drone services, aerial mapping and cinematic video for construction, real estate, telecom and outdoor brands, plus iPhone apps like ƒlatcam. Brighton, Colorado.">
   <link rel="canonical" href="https://liquidsuncreative.com/">
   <link rel="icon" href="/logo.png" type="image/png">
   <meta name="theme-color" content="#1B1714">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Liquid Sun Creative">
-  <meta property="og:description" content="Drone services, aerial mapping, and cinematic video marketing. Denver, Colorado.">
+  <meta property="og:description" content="Drone mapping, video and iPhone apps from a Colorado photographer. Brighton, Colorado.">
   <meta property="og:url" content="https://liquidsuncreative.com/">
   <meta property="og:site_name" content="Liquid Sun Creative">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Liquid Sun Creative">
-  <meta name="twitter:description" content="Drone services, aerial mapping, and cinematic video marketing. Denver, Colorado.">
+  <meta name="twitter:description" content="Drone mapping, video and iPhone apps from a Colorado photographer. Brighton, Colorado.">
 
   <script type="application/ld+json">
   {
@@ -394,6 +394,39 @@
       letter-spacing: 0.08em;
     }
 
+    /* ---- Two doors ---- */
+    .doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; margin-top: -4rem; position: relative; z-index: 2; }
+    .door { display: flex; flex-direction: column; gap: .9rem; padding: 2rem; border-radius: 4px; border: 1px solid var(--rule); background: var(--surface); color: var(--fg); }
+    .door:hover, .door:focus-visible { border-color: var(--accent); color: var(--fg); }
+    .door .mono { color: var(--accent); margin: 0; }
+    .door h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 400; line-height: 1.15; margin: 0; }
+    .door p { color: var(--muted); margin: 0; }
+    .door .go { margin-top: auto; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+    .door-apps { background: var(--ink); color: var(--linen); border-color: var(--ink); }
+    .door-apps p { color: rgba(246,240,224,.75); }
+    .door-apps h2, .door-apps:hover { color: var(--linen); }
+    .icon-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .app-icon { width: 2.6rem; height: 2.6rem; border-radius: 22%; display: grid; place-items: center; color: #fff; font-size: 1.15rem; line-height: 1; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); flex: none; }
+
+    /* ---- Apps shelf ---- */
+    .feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 2.5rem; align-items: center; background: var(--ink); color: var(--linen); border-radius: 4px; padding: 2.5rem; margin-bottom: 1.5rem; overflow: hidden; }
+    .feature h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 400; margin: .4rem 0 .8rem; }
+    .feature p { color: rgba(246,240,224,.8); margin: 0 0 1rem; }
+    .feature .mono { color: var(--golden); }
+    .phone { justify-self: center; width: min(100%, 15rem); aspect-ratio: 9 / 19; border-radius: 2.2rem; background: #0d0b0a; padding: .7rem; box-shadow: 0 30px 60px rgba(0,0,0,.35); }
+    .phone .screen { width: 100%; height: 100%; border-radius: 1.7rem; overflow: hidden; position: relative; background: url('/blog/s4u22/DSC03700.jpg') center / cover; }
+    .phone .screen::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 22%; background: linear-gradient(transparent, rgba(0,0,0,.75)); }
+    .phone .shutter { position: absolute; left: 50%; bottom: 7%; width: 3rem; height: 3rem; margin-left: -1.5rem; border-radius: 50%; border: 3px solid #fff; z-index: 1; }
+    .phone .badge { position: absolute; top: 6%; left: 8%; z-index: 1; font-family: 'IBM Plex Mono', monospace; font-size: .62rem; letter-spacing: .1em; color: #fff; background: #2F4BFF; padding: .2rem .45rem; border-radius: 3px; }
+    @media (max-width: 760px) { .feature { grid-template-columns: 1fr; padding: 1.75rem; } .doors { margin-top: -2.5rem; } }
+    .app-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+    .app-card { display: flex; gap: 1rem; align-items: flex-start; padding: 1.25rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--surface); }
+    .app-card h3 { font-size: 1.1rem; font-weight: 400; margin: 0 0 .2rem; }
+    .app-card p { color: var(--muted); margin: 0; font-size: .93rem; }
+    .status { display: inline-block; font-family: 'IBM Plex Mono', monospace; font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; padding: .15rem .45rem; border-radius: 3px; margin-bottom: .45rem; border: 1px solid var(--rule); color: var(--muted); }
+    .status.live { background: var(--gamma); border-color: var(--gamma); color: var(--ink); }
+    .app-card .store { display: inline-block; margin-top: .55rem; font-family: 'IBM Plex Mono', monospace; font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+
     @media (max-width: 640px) {
       .container { padding: 0 1.25rem; }
       section.band { padding: 3.5rem 0; }
@@ -405,13 +438,14 @@
 
   <header class="site-header">
     <div class="container">
-      <a class="site-mark" href="/" aria-label="Liquid Sun Creative — home">
+      <a class="site-mark" href="/" aria-label="Liquid Sun Creative home">
         <img src="/logo.png" alt="">
         <span>Liquid Sun Creative</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/services/">Services</a>
         <a href="/areas-served/">Areas Served</a>
+        <a href="/apps/">Apps</a>
         <a href="#work">Work</a>
         <a href="/blog/">Newsletter</a>
         <a href="#contact">Contact</a>
@@ -420,14 +454,34 @@
   </header>
 
   <section class="hero" aria-label="Intro">
-    <div class="hero-img" role="img" aria-label="Aerial landscape — Factory Butte, Utah"></div>
+    <div class="hero-img" role="img" aria-label="Aerial landscape, Factory Butte, Utah"></div>
     <div class="container">
-      <p class="mono hero-eyebrow">Drone services · Aerial mapping · Video marketing</p>
-      <h1>Sharp data, <em>sharp storytelling.</em></h1>
-      <p class="hero-lede">FAA Part 107 drone services and cinematic video production for construction, real estate, telecom, and outdoor brands — based in Denver, Colorado, working nationwide.</p>
+      <p class="mono hero-eyebrow">Aerial mapping · Video · Apps</p>
+      <h1>Made in the air, <em>and on your phone.</em></h1>
+      <p class="hero-lede">I've made pictures for 20 years. Liquid Sun Creative turns that into Part 107 drone mapping and video for Colorado builders and brands, and into apps for your iPhone, starting with ƒlatcam.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#contact">Start a Project</a>
-        <a class="btn btn-ghost" href="#services">See Services</a>
+        <a class="btn btn-ghost" href="#apps">See the Apps</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-label="What I make" style="padding-top:0">
+    <div class="container">
+      <div class="doors">
+        <a class="door" href="/services/">
+          <p class="mono">Aerial work</p>
+          <h2>Mapping, progress and video from the air.</h2>
+          <p>Construction progress monitoring, orthomosaics and inspections, and cinematic video, flown across the Denver metro and beyond.</p>
+          <span class="go">Services and areas served →</span>
+        </a>
+        <a class="door door-apps" href="/apps/">
+          <p class="mono" style="color:var(--golden)">Apps</p>
+          <h2>Small, sharp apps for your iPhone.</h2>
+          <p>A camera, a couple of games, a chores tracker and more, built with the same eye.</p>
+          <div class="icon-row"><span class="app-icon" style="background:#2F4BFF" title="ƒlatcam" aria-hidden="true">ƒ</span><span class="app-icon" style="background:#F85D00" title="Clear the Grid" aria-hidden="true">▦</span><span class="app-icon" style="background:#3B8F5A" title="DOYOURWORK" aria-hidden="true">✓</span><span class="app-icon" style="background:#9A2B2B" title="Eat the Prey" aria-hidden="true">◉</span><span class="app-icon" style="background:#3A3A3A" title="THOCK" aria-hidden="true">⌨</span><span class="app-icon" style="background:#D0A500" title="Parallax Front" aria-hidden="true">⬡</span><span class="app-icon" style="background:#EB701E" title="iooc" aria-hidden="true">❝</span></div>
+          <span class="go" style="color:var(--golden)">See the apps →</span>
+        </a>
       </div>
     </div>
   </section>
@@ -435,25 +489,25 @@
   <section class="band" id="process" aria-labelledby="process-heading">
     <div class="container">
       <div class="section-head">
-        <p class="mono eyebrow">How we work</p>
+        <p class="mono eyebrow">How I work</p>
         <h2 id="process-heading">Three steps from idea to deliverable.</h2>
-        <p>Whether it's drone data, marketing video, or both — we translate goals into a scoped project with clear milestones and a final package ready for use.</p>
+        <p>Drone data, marketing video or both: I turn your goals into a scoped project with clear milestones and a final package ready to use.</p>
       </div>
       <div class="process-grid">
         <div class="step">
           <p class="num mono">Step 01</p>
           <h3>You share the mission</h3>
-          <p>Tell us what you need, when you need it, and what success looks like. We translate goals into a scoped project with clear outcomes.</p>
+          <p>Tell me what you need, when you need it and what success looks like. I scope the project around clear outcomes.</p>
         </div>
         <div class="step">
           <p class="num mono">Step 02</p>
-          <h3>We execute the plan</h3>
-          <p>Airspace checks, shot planning, compliance, weather reviews, production logistics — handled. Drone flights and on-the-ground filming with operational discipline.</p>
+          <h3>I fly the plan</h3>
+          <p>Airspace checks, shot planning, compliance, weather and logistics are handled. Then the flights and ground filming, done with discipline.</p>
         </div>
         <div class="step">
           <p class="num mono">Step 03</p>
           <h3>You get the goods</h3>
-          <p>Curated media, edited and formatted, organized for immediate use — whether you're presenting to clients, marketing a product, or documenting a site.</p>
+          <p>Edited, formatted media organized for immediate use, whether you're presenting to clients, marketing a product or documenting a site.</p>
         </div>
       </div>
     </div>
@@ -470,7 +524,7 @@
         <article class="service">
           <h3>Construction Progress Monitoring</h3>
           <p class="tagline">A smarter way to manage your build.</p>
-          <p>Consistent aerial documentation to spot problems early, keep crews safe, and give stakeholders a clear view of progress — across commercial, residential, and public infrastructure.</p>
+          <p>Consistent aerial documentation to spot problems early, keep crews safe, and give stakeholders a clear view of progress across commercial, residential and public infrastructure.</p>
           <ul>
             <li>Scheduled weekly or milestone flights</li>
             <li>Progress photos and timeline flyovers</li>
@@ -480,7 +534,7 @@
         <article class="service">
           <h3>Asset &amp; Site Capture</h3>
           <p class="tagline">See every detail without the risk.</p>
-          <p>High-resolution visuals and orthomosaics of hard-to-reach assets — rooftops, towers, solar arrays, agricultural fields — captured safely from the air.</p>
+          <p>High-resolution visuals and orthomosaics of hard-to-reach assets like rooftops, towers, solar arrays and fields, captured safely from the air.</p>
           <ul>
             <li>2D orthomosaic mapping (GIS-ready)</li>
             <li>Telecom and infrastructure inspection</li>
@@ -490,7 +544,7 @@
         <article class="service">
           <h3>Video Marketing</h3>
           <p class="tagline">Stories that sell.</p>
-          <p>Cinematic, strategy-driven video for real estate, outdoor brands, and industrial clients — written, filmed, edited, and packaged for the channels you actually use.</p>
+          <p>Cinematic, strategy-driven video for real estate, outdoor brands, and industrial clients: written, filmed, edited and packaged for the channels you actually use.</p>
           <ul>
             <li>Listing videos and aerial flyovers</li>
             <li>Lifestyle and adventure brand films</li>
@@ -501,12 +555,59 @@
     </div>
   </section>
 
+  <section class="band" id="apps" aria-labelledby="apps-heading">
+    <div class="container">
+      <div class="section-head">
+        <p class="mono eyebrow">Apps</p>
+        <h2 id="apps-heading">Same eye, smaller screen.</h2>
+        <p>The apps come from the same studio as the aerial work. Four are out now on the App Store, with more on the way.</p>
+      </div>
+      <div class="feature">
+        <div>
+          <span class="status live">On the App Store</span>
+          <p class="mono" style="margin:.6rem 0 0">Camera · iPhone</p>
+          <h3>ƒlatcam</h3>
+          <p>ƒlatcam is the camera I wanted after 20 years of shooting: no clutter between you and the picture. It ships with looks I made from my own work, and lets you make yours.</p>
+          <div class="cta-row"><a class="btn btn-primary" href="https://apps.apple.com/us/app/%C6%92latcam/id6835015210">Get it on the App Store</a><a class="btn btn-ghost" href="/apps/#flatcam" style="color:var(--linen)">About ƒlatcam</a></div>
+        </div>
+        <div class="phone" role="img" aria-label="ƒlatcam on an iPhone, showing one of Matthew's photos"><div class="screen"><span class="badge">ƒLATCAM</span><span class="shutter"></span></div></div>
+      </div>
+      <div class="app-grid">
+        <article class="app-card">
+          <span class="app-icon" style="background:#F85D00" aria-hidden="true">▦</span>
+          <div><span class="status live">On the App Store</span><h3>Clear the Grid</h3><p>A fast grid puzzle. Clear the red and blue blocks before the clock runs out.</p><a class="store" href="https://apps.apple.com/us/app/clear-the-grid-puzzle/id6840787630">App Store →</a></div>
+        </article>
+        <article class="app-card">
+          <span class="app-icon" style="background:#3B8F5A" aria-hidden="true">✓</span>
+          <div><span class="status live">On the App Store</span><h3>DOYOURWORK</h3><p>Chores and points for the whole house, with games as the reward.</p><a class="store" href="https://apps.apple.com/us/app/doyourwork/id6833601994">App Store →</a></div>
+        </article>
+        <article class="app-card">
+          <span class="app-icon" style="background:#9A2B2B" aria-hidden="true">◉</span>
+          <div><span class="status live">On the App Store</span><h3>Eat the Prey</h3><p>A quick arcade game, and a reward for getting your chores done.</p><a class="store" href="https://apps.apple.com/us/app/eat-the-prey-snake-game/id6840778737">App Store →</a></div>
+        </article>
+        <article class="app-card">
+          <span class="app-icon" style="background:#3A3A3A" aria-hidden="true">⌨</span>
+          <div><span class="status testing">Coming soon</span><h3>THOCK</h3><p>A keyboard with curved keys, tuned in its own studio app.</p></div>
+        </article>
+        <article class="app-card">
+          <span class="app-icon" style="background:#D0A500" aria-hidden="true">⬡</span>
+          <div><span class="status dev">In development</span><h3>Parallax Front</h3><p>Turn-based strategy for iPhone, iPad and Apple TV.</p></div>
+        </article>
+        <article class="app-card">
+          <span class="app-icon" style="background:#EB701E" aria-hidden="true">❝</span>
+          <div><span class="status dev">In development</span><h3>iooc</h3><p>A quote at random, right when you need one.</p></div>
+        </article>
+      </div>
+      <p class="work-cta"><a href="/apps/">All the apps →</a></p>
+    </div>
+  </section>
+
   <section class="band" id="areas" aria-labelledby="areas-heading">
     <div class="container">
       <div class="section-head">
         <p class="mono eyebrow">Areas we serve</p>
         <h2 id="areas-heading">Drone services across the Denver metro.</h2>
-        <p>Based in Brighton, we fly construction, mapping, inspection, and video projects throughout the north and central Front Range — and travel nationwide for the right project.</p>
+        <p>From home base in Brighton, I fly construction, mapping, inspection and video projects across the north and central Front Range, and travel nationwide for the right project.</p>
       </div>
       <div class="service-grid" style="grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));">
         <a class="service" style="gap:.5rem;" href="/areas-served/brighton-co/"><h3 style="font-size:1.1rem;">Brighton</h3><p style="font-size:.9rem;">Adams County · home base</p></a>
@@ -531,14 +632,14 @@
       <div class="section-head">
         <p class="mono eyebrow">Selected work</p>
         <h2 id="work-heading">From the field.</h2>
-        <p>Geospatial and aerial mapping deliverables from the technical side of Liquid Sun Creative — selected projects from Matthew's portfolio at gissentanna.com/matthew.</p>
+        <p>Geospatial and aerial mapping deliverables from the technical side of Liquid Sun Creative. The full write-ups live in my portfolio at gissentanna.com/matthew.</p>
       </div>
       <div class="work-grid">
         <a class="work-tile" href="https://gissentanna.com/matthew/work/ccr953-2025-11/">
-          <img loading="lazy" src="https://gissentanna.com/matthew/images/ccr953-hero.jpg" alt="953 Calvary Church Road — aerial photogrammetric mapping">
+          <img loading="lazy" src="https://gissentanna.com/matthew/images/ccr953-hero.jpg" alt="953 Calvary Church Road, aerial photogrammetric mapping">
           <div class="work-caption">
             <p class="mono">Photogrammetry · 67 ac</p>
-            <p class="title">953 Calvary Church Road — RTK Aerial Mapping</p>
+            <p class="title">953 Calvary Church Road: RTK Aerial Mapping</p>
           </div>
         </a>
         <a class="work-tile" href="https://gissentanna.com/matthew/work/tongass-2025-11/">
@@ -585,12 +686,12 @@
     <div class="container">
       <div class="section-head">
         <p class="mono eyebrow">About</p>
-        <h2 id="about-heading">A Colorado studio with a Part 107 in the air and 15 years behind the lens.</h2>
+        <h2 id="about-heading">A Colorado studio with a Part 107 in the air and 20 years behind the lens.</h2>
       </div>
       <div class="about-row">
         <div>
-          <p>Liquid Sun Creative is led by <a href="https://gissentanna.com/matthew/">Matthew Gissentanna Sr.</a>, an FAA Part 107 certified drone pilot, geospatial analyst, and filmmaker based in Brighton, Colorado. We deliver aerial imaging and visual content for clients across the U.S. — combining technical expertise with artistic vision.</p>
-          <p>Whether the brief is construction progress documentation, real estate visuals, asset inspections, or branded marketing content, we run full-service aerial and ground-based production. Fully insured for commercial operations, with a network that lets us travel to where the story is.</p>
+          <p>I'm <a href="https://gissentanna.com/matthew/">Matthew Gissentanna Sr.</a>, an FAA Part 107 drone pilot, geospatial analyst and photographer in Brighton, Colorado. Liquid Sun Creative is my studio: aerial imaging and video for clients across the U.S., and the apps I build when I'm not flying.</p>
+          <p>Construction progress, real estate visuals, asset inspections or brand content: I run full-service aerial and ground production, fully insured for commercial operations, and travel to where the story is.</p>
           <p>For drone-mapping deliverables and geospatial analysis, see Matthew's portfolio at <a href="https://gissentanna.com/matthew/">gissentanna.com/matthew</a>.</p>
         </div>
         <div class="credentials">
@@ -598,7 +699,7 @@
           <ul>
             <li>FAA Part 107 Remote Pilot</li>
             <li>Fully insured for commercial UAS operations</li>
-            <li>15+ years filmmaking &amp; photography</li>
+            <li>20 years of photography and filmmaking</li>
             <li>Based in Brighton, CO · Serving nationwide</li>
             <li>Portfolio: <a href="https://gissentanna.com/matthew/">gissentanna.com/matthew</a></li>
           </ul>
@@ -611,8 +712,8 @@
     <div class="container">
       <div class="section-head">
         <p class="mono eyebrow">Contact</p>
-        <h2 id="contact-heading">Tell us what you need.</h2>
-        <p>Send a note or call — we typically reply within one business day.</p>
+        <h2 id="contact-heading">Tell me what you need.</h2>
+        <p>Send a note or call. I usually reply within one business day.</p>
       </div>
       <div class="contact-grid">
         <div class="contact-card">
@@ -634,6 +735,9 @@
         <span>Liquid Sun Creative · Brighton, CO</span>
       </div>
       <nav aria-label="Footer" class="footer-nav">
+        <a href="/services/">Services</a>
+        <a href="/apps/">Apps</a>
+        <a href="/areas-served/">Areas Served</a>
         <a href="/blog/">Newsletter</a>
         <a href="https://gissentanna.com/matthew/">Portfolio</a>
       </nav>
