@@ -45,7 +45,8 @@
     .doc h2 { font-size: 1.35rem; font-weight: 400; margin: 0 0 .5rem; }
     .doc p { color: var(--muted); font-size: 1.05rem; margin: 0 0 .75rem; }
     .doc a { color: var(--fg); }
-    .soon { display: inline-block; font-family: 'IBM Plex Mono', monospace; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; padding: .2rem .5rem; border-radius: 3px; border: 1px solid var(--rule); color: var(--muted); }
+    .doc .cta-row { margin: 1.25rem 0 .75rem; }
+    .doc a.btn-primary, .doc a.btn-primary:hover { color: var(--ink); }
   </style>
 </head>
 <body>
@@ -91,8 +92,9 @@
   <section class="band" aria-labelledby="h-android">
     <div class="container"><div class="doc">
       <h2 id="h-android">Android</h2>
-      <p>Early Android test build, offline only for now. Playing against iPhone friends is coming.</p>
-      <p><span class="soon">Download coming soon</span></p>
+      <p>Version 1.0.1 for Android 9 or newer, offline only for now. Playing against iPhone friends is coming.</p>
+      <div class="cta-row"><a class="btn btn-primary" href="https://github.com/projectparallax/parallax-android-builds/releases/latest/download/parallax-tactics-android.apk">Download for Android</a></div>
+      <p>If you installed an earlier test build, uninstall it first (this clears offline saves).</p>
     </div></div>
   </section>
 
